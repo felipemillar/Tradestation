@@ -1,0 +1,20 @@
+# Credenciales y tokens
+.env
+*.tokens.json
+
+# Cache y entornos virtuales
+.venv/
+.uv_cache/
+.uv_tools/
+.uv_python/
+__pycache__/
+*.pyc
+
+# Sistema
+.DS_Store
+Thumbs.db
+
+# IDE
+.idea/
+*.swp
+*.swo

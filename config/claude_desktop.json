@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "tradestation": {
+      "command": "tradestation-mcp",
+      "env": {
+        "TS_CLIENT_ID": "REEMPLAZAR_CON_TU_CLIENT_ID",
+        "TS_CLIENT_SECRET": "REEMPLAZAR_CON_TU_CLIENT_SECRET",
+        "TS_REDIRECT_PORT": "3001"
+      }
+    }
+  }
+}
